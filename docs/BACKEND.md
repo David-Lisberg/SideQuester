@@ -7,10 +7,10 @@ This local backend uses SQLite through the pure-Go `modernc.org/sqlite` driver. 
 ```powershell
 $env:GOCACHE = "$PWD/.gocache"
 go mod tidy
-go run .
+go run .\backend
 ```
 
-The API and frontend are served together at `http://localhost:8080`. The API listens under `/api/...`, while the static pages are available at `/`, `/quests.html`, `/leaderboard.html`, and `/profile.html`.
+The API and frontend are served together at `http://localhost:8080`. The API listens under `/api/...`, while the static pages are available at `/`, `/groups.html`, `/quests.html`, `/leaderboard.html`, and `/profile.html`.
 
 If port 8080 is already in use, start on another port:
 
